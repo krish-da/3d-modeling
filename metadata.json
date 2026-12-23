@@ -1,0 +1,6 @@
+{
+  "name": "La Marque by Lilamani — 3D Architectural Explorer",
+  "description": "Real-time 3D architectural visualization of La Marque on Iscon–Ambli BRTS Road, Ahmedabad, with real surrounding OSM streets, floor-by-floor 3D cutaways, and true height-accurate 360° window and balcony views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
